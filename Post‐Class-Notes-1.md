@@ -8,3 +8,7 @@ I was also convinced that DC motors generate AC.
 Then Arjun and I were talking and he mentioned that DC motors generate DC because they are brushed.
 Upon reading on this further, I found this [page](https://www.portescap.com/en/newsroom/whitepapers/2021/12/running-a-brushed-dc-motor-as-a-generator). From reading this page, I learnt that DC motors can be brushed or brushless. Brushed DC motors produce DC, whereas brushless DC motors produce AC.
 ***
+
+As I was going over the syllabus, I'm most excited for the solar project. I remember as a kid, our school would take us on field trips where we'd learn how solar energy is harvested. We even used what we learnt to make food. So I've always been intrigued by that, and that project would be really fun to work on.
+
+For the Kinetic project, I thought of making a IR motion sensor device that causes an LED to light up/a buzzer to turn on, as a device that would help one keep alert if there are predators coming in. Since, this would a device that would be used at night, I'd need to figure out a way to store kinetic energy, perhaps by some form of chemical energy. The IR motion sensor, can be made using a photocoupler, which can be made using an IR LED and a photodiode.
